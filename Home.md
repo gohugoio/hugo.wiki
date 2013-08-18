@@ -1,3 +1,3 @@
 Welcome to the hugo wiki!
 
-Some sites [[Powered by Hugo]]
+[[Powered by Hugo]] - list of some sites powered by Hugo
