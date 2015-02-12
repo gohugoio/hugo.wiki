@@ -5,6 +5,7 @@ Have a blog/site powered by hugo? Add it to the list!
 * http://www.blurbsmith.net/
 * http://npf.io/
 * https://peteraba.com/
+* http://harkx.com/
 
 There are a lot more Hugo sites listed in
 
