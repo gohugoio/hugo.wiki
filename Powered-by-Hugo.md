@@ -6,6 +6,7 @@ Have a blog/site powered by hugo? Add it to the list!
 * http://npf.io/
 * https://peteraba.com/
 * http://harkx.com/
+* http://railsbling.com/
 
 There are a lot more Hugo sites listed in
 
