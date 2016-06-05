@@ -7,6 +7,7 @@ Have a blog/site powered by hugo? Add it to the list!
 * https://peteraba.com/
 * http://harkx.com/
 * http://railsbling.com/
+* http://SivaVishnu.org/
 
 There are a lot more Hugo sites listed in
 
