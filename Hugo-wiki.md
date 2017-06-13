@@ -1,0 +1,1 @@
+Please refer to the official documentation at https://www.gohugo.io
